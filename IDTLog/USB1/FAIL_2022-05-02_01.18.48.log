@@ -1,0 +1,20 @@
+20220502-01:18:48  usb1:Start downloading with VCom!
+20220502-01:18:48  20220502-01:18:48  20220502-01:18:48  
+20220502-01:18:48  usb1:Opening COM41 Success
+20220502-01:18:48  usb1:download mode enter:31
+20220502-01:18:48  usb1:Downloading xloader begin.
+20220502-01:18:49  usb1:Writing xloader...
+20220502-01:18:49  usb1:Write delay = 3000 ms.
+20220502-01:18:52  usb1:Download xloader end.
+20220502-01:18:52  usb1:download mode enter:255
+20220502-01:18:52  usb1:Downloading uce begin.
+20220502-01:18:53  usb1:Writing uce...
+20220502-01:18:53  usb1:Write delay = 3000 ms.
+20220502-01:18:56  usb1:Download uce end.
+20220502-01:18:56  usb1:download mode enter:255
+20220502-01:18:56  usb1:Downloading fastboot begin.
+20220502-01:19:13  usb1:Writing fastboot...
+20220502-01:19:13  usb1:Write delay = 3000 ms.
+20220502-01:19:16  usb1:Download fastboot end.
+20220502-01:19:16  usb1:VCom download successfully.
+20220502-01:19:47  FAIL (59 s). Error (41)

@@ -1,0 +1,25 @@
+20220502-00:47:08  usb1:Start downloading with VCom!
+20220502-00:47:08  usb1:Load DownLoadBoot Version 2.0.0.9
+20220502-00:47:08  usb1:Opening COM39 Success
+20220502-00:47:08  usb1:download mode enter:31
+20220502-00:47:08  usb1:Downloading xloader begin.
+20220502-00:47:09  usb1:Writing xloader...
+20220502-00:47:09  usb1:Write delay = 3000 ms.
+20220502-00:47:12  usb1:Download xloader end.
+20220502-00:47:12  usb1:download mode enter:255
+20220502-00:47:12  usb1:Downloading uce begin.
+20220502-00:47:12  usb1:Writing uce...
+20220502-00:47:12  usb1:Write delay = 3000 ms.
+20220502-00:47:15  usb1:Download uce end.
+20220502-00:47:15  usb1:download mode enter:255
+20220502-00:47:15  usb1:Downloading fastboot begin.
+20220502-00:47:30  usb1:Writing fastboot...
+20220502-00:47:30  usb1:Write delay = 3000 ms.
+20220502-00:47:33  usb1:Download fastboot end.
+20220502-00:47:33  usb1:VCom download successfully.
+20220502-00:47:34  usb1:Continue downloading with Fastboot!
+20220502-00:47:34  usb1:nPosID = 1.
+20220502-00:47:36  usb1:Load DownLoadFastBoot Version 2.0.0.9
+20220502-00:47:36  usb1:There is no image file...
+20220502-00:47:36  20220502-00:47:36  20220502-00:47:36
+20220502-00:47:36  PASS (28 s)
